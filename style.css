@@ -1,3 +1,7 @@
 html{
     font-family: 'Courier New', Courier, monospace;
 }
+
+.active {
+    opacity: 0;
+}
